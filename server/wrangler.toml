@@ -14,4 +14,4 @@ new_sqlite_classes = ["Room"]
 
 [vars]
 # Web pages allowed to join rooms (comma-separated). Add your own domain here if you host the app elsewhere.
-ALLOWED_ORIGINS = "https://djr4jat.github.io,https://rajat-ed.github.io,http://127.0.0.1:47321,http://localhost:8765,http://127.0.0.1:8765"
+ALLOWED_ORIGINS = "https://rajjo-dev99.github.io,https://rajat-ed.github.io,http://127.0.0.1:47321,http://localhost:8765,http://127.0.0.1:8765"
